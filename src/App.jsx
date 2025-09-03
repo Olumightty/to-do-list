@@ -27,7 +27,7 @@ function App() {
   }
 
   function handleEdit(event, index){
-    setActiveEdit(index)
+    setActiveEdit(index);
   }
 
   function handleCancelEdit(){
